@@ -53,7 +53,7 @@ mongoose.connect(URI).then(() => {
 
 app.get('/', (req, res) => {
     redisClient.set('message', 'Hello, MR.anoubes!');
-    res.send('<h1>Hello, Mohamed From Docker!</h1>');
+    res.send('<h1>Hello, Mohamed From AWS!</h1>');
 });
 
 app.get('/data', async (req, res) => {
