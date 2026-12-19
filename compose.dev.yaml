@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  app-express:
+    build:
+      context: .
+      target: development
+    command: npm run dev
+    volumes:
+      - ./src:/app/src:ro,z
+    environment:
+      - NODE_ENV=development
