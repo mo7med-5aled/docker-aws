@@ -1,6 +1,7 @@
 const express = require('express');
 const mongoose = require('mongoose');   
 const redis = require('redis');
+const os = require('os');
 // const { Client } = require('pg');
 
 //init app
@@ -53,6 +54,7 @@ mongoose.connect(URI).then(() => {
 
 app.get('/', (req, res) => {
     redisClient.set('message', 'Hello, MR.anoubes!');
+    console.log(`Trafic from host: ${os.hostname}`);
     res.send('<h1>Hello, Mohamed From AWS!</h1>');
 });
 
